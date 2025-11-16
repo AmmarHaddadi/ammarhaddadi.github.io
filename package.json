@@ -5,7 +5,7 @@
   "scripts": {
     "dev": "astro dev --host --show",
     "start": "astro dev --host",
-    "build": "astro check && astro build",
+    "build": "npm run patch-package && astro check && astro build",
     "preview": "astro preview",
     "astro": "astro",
     "check": "npm run check:cv && astro check",
