@@ -80,13 +80,8 @@
             "level": ""
         },
         {
-            "name": "go",
-            "level": "",
-            "keywords": [
-                "Concurrency",
-                "API",
-                "web"
-            ]
+            "name": "go-wordmark",
+            "level": ""
         },
         {
             "name": "C++",

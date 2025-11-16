@@ -75,6 +75,7 @@ export const SKILL_ICON_MAP = {
     hono: 'devicon:hono',
     bash: 'devicon:bash',
     drizzle: 'devicon:drizzle',
+    'go-wordmark': 'devicon:go-wordmark',
     hugo: 'devicon:hugo'
 
 };
