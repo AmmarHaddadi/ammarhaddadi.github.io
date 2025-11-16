@@ -2,13 +2,13 @@
 import Section from "../Section.astro"
 import { volunteer as volunteerData } from "@cv"
 import type { Volunteer } from "@/data/cv"
-const volunteer = volunteerData as Volunteer[]
+const volunteer = volunteerData? volunteerData as Volunteer[]: null
 ---
 
 <Section title="Volunteer">
   <ul>
     {
-      volunteer.map(
+      volunteer?.map(
         ({ organization, startDate, endDate, position, summary, url }) => {
           const startYear = new Date(startDate).getFullYear()
           const endYear =

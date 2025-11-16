@@ -45,12 +45,12 @@ const printInfo = [email, phone, linkedinUrl].filter(Boolean).join(" • ")
         {
           phone && (
             <a
-              href={`tel:${phone}`}
+              href={`https://wa.me/${phone}`}
               title={`Call ${name} at the number ${phone}`}
               target="_blank"
               rel="noopener noreferrer"
             >
-              <Icon name="phone" />
+              <Icon name="wtsp" />
             </a>
           )
         }

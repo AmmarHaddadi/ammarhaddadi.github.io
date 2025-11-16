@@ -9,7 +9,7 @@ const work = workData as Work[]
   <ul>
     {
       work.map(
-        ({ name, startDate, endDate, position, summary, url="" }) => {
+        ({ name, startDate, endDate, position, summary }) => {
           const startYear = new Date(startDate).getFullYear()
           const endYear =
             endDate != null ? new Date(endDate).getFullYear() : "Present"
@@ -20,9 +20,9 @@ const work = workData as Work[]
                 <header>
                   <div>
                     <h3>
-                      <a href={url} title={`View ${name}`} target="_blank">
+                      <h4 class="work-ttl">
                         {name}
-                      </a>
+                      </h4>
                     </h3>
                     <h4>{position}</h4>
                   </div>
@@ -66,13 +66,14 @@ const work = workData as Work[]
     color: #111;
   }
 
-  article a {
+  article .work-ttl {
     color: #111;
+    font-weight: 600;
   }
 
-  article a:hover {
-    text-decoration: underline;
-  }
+  <!-- article .work-ttl:hover { -->
+    <!-- text-decoration: underline; -->
+  <!-- } -->
 
   article h4 {
     color: #222;
@@ -91,6 +92,8 @@ const work = workData as Work[]
     font-size: 0.85rem;
     min-width: 102px;
     cursor: default;
+    font-family: monospace;
+    font-weight: 600;
   }
 
   [data-title]:hover:after {

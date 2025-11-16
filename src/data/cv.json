@@ -1,148 +1,216 @@
 {
-  "meta": {
-    "theme": "professional"
-  },
-  "basics": {
-    "name": "John Doe",
-    "label": "Software Engineer",
-    "email": "johndoe@example.com",
-    "phone": "+1 234 567 890",
-    "url": "https://johndoe.dev",
-    "image": "/profile.jpg",
-    "summary": "Passionate developer with 5+ years of experience in building web applications.",
-    "location": {
-      "address": "",
-      "postalCode": "",
-      "city": "Palo Alto",
-      "countryCode": "US",
-      "region": "California"
+    "meta": {
+        "theme": "professional"
     },
-    "profiles": [
-      {
-        "network": "LinkedIn",
-        "username": "johndoe",
-        "url": "https://linkedin.com/in/johndoe"
-      },
-      {
-        "network": "GitHub",
-        "username": "jsonresume",
-        "url": "https://github.com/jsonresume"
-      }
+    "volunteer" : null,
+    "basics": {
+        "name": "Ammar Haddadi - عمار حدادي",
+        "label": "Software Engineer",
+        "email": "ammarhaddadi@outlook.com",
+        "phone": "+212627844708",
+        "url": "https://ammarhaddadi.github.io",
+        "image": "/profile.jpg",
+        "summary": "Passionate software engineer with 4+ years of experience in architucturing and building modern web applications, automating tasks and optimizing user experiences, I can do just about anything.",
+        "location": {
+            "city": "Tetouan",
+            "countryCode": "MA",
+            "region": "Morocco (UTC+1)"
+        },
+        "profiles": [
+            {
+                "network": "GitHub",
+                "username": "ammarhaddadi",
+                "url": "https://github.com/ammarhaddadi"
+            }
+        ]
+    },
+    "work": [
+        {
+            "name": "Freelancing",
+            "startDate": "2024-02-01",
+            "summary": "Web apps, landing pages, desktop apps, scrappers... you name it, I make it. Professional and fast,  I take care of everything needed."
+        },
+        {
+            "name": "Full Stack Developper at W38 STUDIO",
+            "url": "https://w38stdio.com",
+            "startDate": "2022-11-8",
+            "endDate": "2023-06-01",
+            "summary": "Developing landing pages and with CMS in Next.js for our clients."
+        }
+    ],
+    "education": [
+        {
+            "institution": "1337",
+            "area": "Software Engeneering",
+            "url": "https://linkedin.com/school/1337-coding-school",
+            "studyType": "",
+            "startDate": "2024-09-01",
+            "courses": [
+
+            ]
+        }
+    ],
+    "skills": [
+        {
+            "name": "Typescript",
+            "level": ""
+        },
+        {
+            "name": "Bun",
+            "level": ""
+        },
+        {
+            "name": "hono",
+            "level": ""
+        },
+        {
+            "name": "Svelte",
+            "level": ""
+        },
+        {
+            "name": "htmx",
+            "level": ""
+        },
+        {
+            "name": "gsap",
+            "level": ""
+        },
+        {
+            "name": "vitejs",
+            "level": ""
+        },
+        {
+            "name": "go",
+            "level": "",
+            "keywords": [
+                "Concurrency",
+                "API",
+                "web"
+            ]
+        },
+        {
+            "name": "C++",
+            "level": ""
+        },
+        {
+            "name": "Python",
+            "level": ""
+        },
+        {
+            "name": "jupyter",
+            "level": ""
+        },
+        {
+            "name": "hugo",
+            "level": ""
+        },
+        {
+            "name": "astro",
+            "level": ""
+        },
+        {
+            "name": "bash",
+            "level": ""
+        },
+        {
+            "name": "sqlite",
+            "level": ""
+        },
+        {
+            "name": "google maps api",
+            "level": ""
+        },
+        {
+            "name": "betterstack",
+            "level": ""
+        },
+        {
+            "name": "vercel",
+            "level": ""
+        },
+        {
+            "name": "netlify",
+            "level": ""
+        },
+        {
+            "name": "google cloud",
+            "level": ""
+        },
+        {
+            "name": "cloudflare",
+            "level": ""
+        },
+        {
+            "name": "appwrite",
+            "level": ""
+        },
+        {
+            "name": "supabase",
+            "level": ""
+        },
+        {
+            "name": "Linux",
+            "level": ""
+        },
+        {
+            "name": "docker",
+            "level": ""
+        },
+        {
+            "name": "nginx",
+            "level": ""
+        },
+        {
+            "name": "ngrok",
+            "level": ""
+        },
+        {
+            "name": "Photoshop",
+            "level": ""
+        },
+        {
+            "name": "Figma",
+            "level": ""
+        }
+    ],
+    "languages": [
+        {
+            "language": "اللغة العربية",
+            "fluency": "Native"
+        },
+        {
+            "language": "English",
+            "fluency": "C2"
+        },
+        {
+            "language": "French (Français)",
+            "fluency": "B2"
+        }
+    ],
+    "projects": [
+        {
+            "name": "Codename: blackbox",
+            "description": "Big client and big app, a direct competitor to TikTok and Instagram aimed to buisness owners, can't say much now, work in progress, but I'm in charge of the architecting and the backend.",
+            "isActive": true,
+            "highlights": [
+                "Built to handle thousands of concurrent video streams",
+                "Sophisticated microservices architucture with high stress tolerance",
+                "On the fly video transcoding and optimizations"
+            ],
+            "github": "",
+            "url": "https://smma.app"
+        },
+        {
+            "name": "smma.app (down for maintenence)",
+            "description": "Smart leads finder and analyzer for marketing agencies.",
+            "isActive": false,
+            "highlights": [
+                "Utilizes golang concurrency to treat 1000s of JSON objects in seconds",
+                "Faster than the fastest alternative in the market (2mins vs 47mins)",
+                "Acceptes instant crypto payments"
+            ],
+            "github": "",
+            "url": "https://smma.app"
+        }
     ]
-  },
-  "work": [
-    {
-      "name": "Tech Company",
-      "position": "Senior Developer",
-      "url": "https://techcompany.com",
-      "startDate": "2020-06-01",
-      "summary": "Developing full-stack applications using JavaScript, React, and Node.js."
-    },
-    {
-      "name": "Web Agency",
-      "position": "Frontend Developer",
-      "url": "https://webagency.com",
-      "startDate": "2018-01-01",
-      "endDate": "2020-05-01",
-      "summary": "Worked on various client projects, focusing on responsive design and performance optimization."
-    },
-    {
-      "name": "Startup Inc.",
-      "position": "Intern",
-      "url": "https://startupinc.com",
-      "startDate": "2017-06-01",
-      "endDate": "2017-12-01",
-      "summary": "Assisted in the development of a web application for internal use."
-    }
-  ],
-  "volunteer": [
-    {
-      "organization": "Open Source Initiative",
-      "position": "Contributor",
-      "url": "https://opensource.org",
-      "startDate": "2021-01-01",
-      "summary": "Contributing to open-source projects and helping maintain documentation."
-    }
-  ],
-  "education": [
-    {
-      "institution": "University of Tech",
-      "area": "Computer Science",
-      "studyType": "Bachelor of Science",
-      "startDate": "2016-09-01",
-      "endDate": "2020-06-01",
-      "courses": [
-        "DB1101 - Basic SQL"
-      ]
-    }
-  ],
-  "skills": [
-    {
-      "name": "Astro",
-      "level": "Proficient",
-      "keywords": ["Frontend", "Static Site Generation"]
-    },
-    {
-      "name": "HTML",
-      "level": "Advanced",
-      "keywords": ["JavaScript", "React", "Node.js"]
-    },
-    {
-      "name": "CSS",
-      "level": "Advanced",
-      "keywords": ["Frontend", "Responsive Design"]
-    },
-    {
-      "name": "JavaScript",
-      "level": "Intermediate",
-      "keywords": ["ES6", "Async/Await"]
-    },
-    {
-      "name": "Git",
-      "level": "Intermediate",
-      "keywords": ["Version Control", "Collaboration"]
-    },
-    {
-      "name": "GitHub",
-      "level": "Expert",
-      "keywords": ["Version Control", "Collaboration"]
-    },
-    {
-      "name": "Node.js",
-      "level": "Intermediate",
-      "keywords": ["Backend", "API Development"]
-    },
-    {
-      "name": "Frontend",
-      "level": "Intermediate",
-      "keywords": ["React", "Svelte", "tailwind"]
-    },
-    {
-      "name": "TypeScript",
-      "level": "Intermediate",
-      "keywords": ["JavaScript", "Static Typing"]
-    }
-  ],
-  "languages": [
-    {
-      "language": "English",
-      "fluency": "Native"
-    }
-  ],
-  "projects": [
-    {
-      "name": "Portfolio Website",
-      "description": "A personal website showcasing my work and skills.",
-      "isActive": true,
-      "highlights": [
-        "Built with love using the Astrolio template",
-        "Responsive design using Astro, Typescript, and Ninja Keys",
-        "Integrated with GitHub API to display projects",
-        "Employed the JSON Resume format for easy updates"
-      ],
-      "github": "https://github.com/jsonresume",
-      "url": "https://jsonresume.org"
-    }
-  ]
 }
-  
