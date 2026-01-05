@@ -1,24 +1,36 @@
-import { glob } from 'astro/loaders'
-import { defineCollection, z } from 'astro:content'
+import { defineCollection, z } from "astro:content";
+import { glob } from "astro/loaders";
 
-const posts = defineCollection({
-  // Load Markdown and MDX files in the `src/content/posts/` directory.
-  loader: glob({ base: './src/content/posts', pattern: '**/*.{md,mdx}' }),
-  // Type-check frontmatter using a schema
+const blog = defineCollection({
+  loader: glob({ pattern: "**/*.{md,mdx}", base: "./src/data/blog" }),
   schema: () =>
     z.object({
+      pubDatetime: z.date(),
+      series: z.string().optional(),
+      image: z.string().optional(),
       title: z.string(),
-      // Transform string to Date object
-      pubDate: z.coerce.date(),
-      image: z.string().optional()
-    })
-})
+      draft: z.boolean().optional(),
+      tags: z.array(z.string()).default(["others"]),
+      category: z.string(),
+      description: z.string(),
+    }),
+});
 
-const about = defineCollection({
-  // Load Markdown files in the `src/content/about/` directory.
-  loader: glob({ base: './src/content/about', pattern: '**/*.md' }),
-  // Type-check frontmatter using a schema
-  schema: z.object({})
-})
+const projects = defineCollection({
+  loader: glob({ pattern: "**/*.{md,mdx}", base: "./src/data/projects" }),
+  schema: () =>
+    z.object({
+      name: z.string(),
+      technologies: z.array(z.string()),
+      description: z.string(),
+      image: z.string().optional(),
+      sourceCode: z.string().optional(),
+      preview: z.string().optional(),
+      type: z.union([
+        z.literal("core"),
+        z.literal("side"),
+      ])
+    }),
+});
 
-export const collections = { posts, about }
+export const collections = { blog, projects };
