@@ -4,6 +4,6 @@ export const SITE = {
   profile: "https://ammarhaddadi.github.io",
   desc: " A little about me",
   title: "Ammar Haddadi",
-  ogImage: '/og-image.jpg',
+  ogImage: '/og-image.png',
   postPerPage: 6,
 } as const;
