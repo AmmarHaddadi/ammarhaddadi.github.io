@@ -1,33 +1,34 @@
 export const PROFILE_INFO = {
-  role: 'Software Engineer / Full-stack Developer',
-  logo: 'Ammar Haddadi',
+  role: "Solutions & Software Engineer",
+  logo: "Ammar Haddadi",
   slogan: null,
   displayName: "Ammar Haddadi",
   email: "ammarhaddadi@outlook.com",
   about: `
-I'm a **software engineer** with expertise in **full-stack development**,
-**architecting** and a strong eye for **performance**. Always up to date with modern tech.
+I’m a software engineer focused on backend systems, full-stack development,
+and performance-oriented architecture. I enjoy building scalable applications,
+optimizing infrastructure, and designing efficient systems from the ground up.
 
 I can:
 
-♦  Plan an app from A to Z with **scalability**, **UX**, **DX** and **cost** in mind
+♦ Design and build scalable backends, APIs, and microservices
 
-♦  Design and develope **backends/APIs/microservices**
+♦ Architect applications with performance, scalability, DX, UX, and infrastructure cost in mind
 
-♦  Work with **SQL databases**
+♦ Develop full-stack applications using modern TypeScript and Go ecosystems
 
-♦  **Scrap** APIs or Webpages
+♦ Work with SQL databases, and do data modeling
 
-♦  **Automate** work in python/bash
+♦ Build concurrent and high-performance systems in Go and low-level environments
 
-♦  Setup **CI/CD** pipelines in **github actions**
+♦ Reverse-engineer APIs, build scrapers, and automate workflows using Python and Bash
 
-♦  Setup **Linux** servers and manage them
+♦ Review code, identify performance bottlenecks, and improve system reliability
 
-♦  **Manage** projects, **review** code and write **documentation**
+♦ Set up CI/CD pipelines with GitHub Actions and automated deployment workflows
 
-and more!
+♦ Deploy, configure, and maintain Linux servers and cloud infrastructure
+
+♦ Write technical documentation, review PRs, and collaborate across development workflows
 `,
 } as const;
-
-

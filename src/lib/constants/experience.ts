@@ -126,12 +126,12 @@ export const EXPERIENCES: Experience[] = [
         company: "Education",
         positions: [
             {
-                title: "Software Engineering | 1337 coding school",
+                title: "Architect in Digital Technologies | 1337 coding school",
                 year: "09.2024 - present",
                 description: `
-- ♦ Built a strong foundation in **software engineering**.
-- ♦ Gained hands-on experience with **C/C++** and **Linux**, enhancing problem-solving and system-level programming skills.
-- ♦ Strengthened **collaborative skills** through group projects, presentations, and technical discussions.
+- ♦ Built a strong foundation in software engineering.
+- ♦ Gained hands-on experience with C/C++ and Linux, enhancing problem-solving and system-level programming skills.
+- ♦ Strengthened collaborative skills through group projects, presentations, and technical discussions.
             `,
                 skills: [
                     "C/C++",
